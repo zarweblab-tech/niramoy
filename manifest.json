@@ -1,0 +1,25 @@
+{
+ "name": "নিরাময়",
+ "short_name": "নিরাময়",
+ "description": "বাংলায় ঔষধের সহজ পরিচিতি",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#F1F7F5",
+ "theme_color": "#0F5C54",
+ "lang": "bn",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any maskable"
+  }
+ ],
+ "id": "./",
+ "scope": "./",
+ "orientation": "portrait",
+ "categories": [
+  "medical",
+  "health"
+ ]
+}
